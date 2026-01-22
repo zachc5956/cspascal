@@ -1,4 +1,0 @@
-Program hellogit;
-BEGIN
-  Writeln('Hello GitHub');
-END.
